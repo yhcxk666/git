@@ -1,6 +1,6 @@
 #include <iostream>
 using namespace std;
 int main() {
-    cout << "萝卜" << endl;
+    cout << "yebaoyi" << endl;
     return 0;
 }
